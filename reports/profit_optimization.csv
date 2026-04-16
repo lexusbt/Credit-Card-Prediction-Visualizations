@@ -1,0 +1,7 @@
+Model,Optimal Threshold,Max Profit
+Logistic Regression,0.21000000000000002,-4438000
+Random Forest,0.2,-4413250
+XGBoost,0.2,-4804750
+Gradient Boosting,0.21000000000000002,-4538250
+SVM,0.2,-5020000
+KNN,0.2,-4496750
